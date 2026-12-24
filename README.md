@@ -1,4 +1,4 @@
-# Audit Flash
+# Pilotage
 
-Audit de poste en 2 minutes : cartes à glisser, signatures au doigt, PDF avec QR code de vérification.
-Aucune donnée enregistrée ni envoyée : tout reste sur l’appareil.
+Audit de poste en 2 minutes (Dispatch, Anti-échappement Départ, Anti-échappement Arrivée) : cartes à glisser, ressenti de l’agent, signatures au doigt, PDF avec QR code qui rouvre le compte rendu.
+Aucune donnée enregistrée ni envoyée à un serveur : le QR code contient lui-même le compte rendu.
